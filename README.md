@@ -15,7 +15,7 @@ GitHub 저장소에서 Add file > Create new file을 누르고, 파일 이름을
 ```
 ---
 date: 2026-12-30 08:30:00 +0900
-topic: 공공데이터
+topic: 데이터 구축 및 개방
 ---
 여기에 두세 문장을 적습니다.
 ```
@@ -32,14 +32,14 @@ related: synthetic-data-pets
 
 `date`가 미래 시각이면 글이 나타나지 않습니다.
 
-## 긴 글 (Archive)
+## 아카이브 (긴 글)
 
 `_posts/2026-12-30-short-name.md`로 만듭니다. `tldr`, `insight`, `checklist`는 없어도 됩니다.
 
 ```
 ---
 title: "제목"
-topic: 자율형 AI
+topic: AI 안전 및 신뢰
 tldr: "핵심 요약"
 insight: "한 줄 제언"
 checklist:

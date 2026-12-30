@@ -31,10 +31,10 @@
     </button>
   </header>
   <nav aria-label="주요 메뉴">
-    <a href="{{ '/' | relative_url }}"{% if page.nav == "archive" %} aria-current="true"{% endif %}>Archive</a>
+    <a href="{{ '/' | relative_url }}"{% if page.nav == "archive" %} aria-current="true"{% endif %}>아카이브</a>
     <a href="{{ '/memos/' | relative_url }}"{% if page.nav == "memos" %} aria-current="true"{% endif %}>출근길 메모</a>
-    <a href="{{ '/docent/' | relative_url }}"{% if page.nav == "docent" %} aria-current="true"{% endif %}>SenseDocent</a>
-    <a href="{{ '/about/' | relative_url }}"{% if page.nav == "about" %} aria-current="true"{% endif %}>About</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.nav == "about" %} aria-current="true"{% endif %}>소개</a>
+    <a href="{{ '/docent/' | relative_url }}" class="app">센스도슨트 앱</a>
   </nav>
   <main>
 {{ content }}

@@ -8,7 +8,7 @@ permalink: /memos/
 <h1 class="sr">출근길 메모</h1>
 <p class="lead">{{ page.description }}</p>
 {% assign memos = site.memos | sort: "date" | reverse %}
-<div class="tools">{% include filters.html items=memos %}</div>
+<div class="tools">{% include filters.html %}</div>
 <ul class="memos" id="list">
 {% for m in memos %}
   <li class="memo" data-topic="{{ m.topic | escape }}">
@@ -16,3 +16,4 @@ permalink: /memos/
   </li>
 {% endfor %}
 </ul>
+<p class="empty" id="empty" role="status" hidden>아직 이 주제의 메모가 없습니다.</p>

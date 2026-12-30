@@ -37,7 +37,12 @@ content:
         type: select
         required: true
         options:
-          values: [공공데이터, 프라이버시·PETs, 자율형 AI]
+          values:
+            - { value: 데이터 구축 및 개방, label: "데이터 구축 및 개방 (데이터 공급 및 활용)" }
+            - { value: 데이터 거버넌스, label: "데이터 거버넌스 (데이터 관리 체계)" }
+            - { value: AI 안전 및 신뢰, label: "AI 안전 및 신뢰 (AI 기술적·제도적 안정성)" }
+            - { value: AI 윤리 및 포용, label: "AI 윤리 및 포용 (사회적 가치 및 접근성)" }
+            - { value: 정보보호 및 사이버보안, label: "정보보호 및 사이버보안 (인프라·시스템 방어)" }
       - name: date
         label: 날짜와 시각
         type: date
@@ -66,7 +71,7 @@ content:
           search: fields.title
 
   - name: posts
-    label: 긴 글 (Archive)
+    label: 아카이브 (긴 글)
     type: collection
     path: _posts
     filename: "{year}-{month}-{day}-{fields.slug}.md"
@@ -98,7 +103,12 @@ content:
         type: select
         required: true
         options:
-          values: [공공데이터, 프라이버시·PETs, 자율형 AI]
+          values:
+            - { value: 데이터 구축 및 개방, label: "데이터 구축 및 개방 (데이터 공급 및 활용)" }
+            - { value: 데이터 거버넌스, label: "데이터 거버넌스 (데이터 관리 체계)" }
+            - { value: AI 안전 및 신뢰, label: "AI 안전 및 신뢰 (AI 기술적·제도적 안정성)" }
+            - { value: AI 윤리 및 포용, label: "AI 윤리 및 포용 (사회적 가치 및 접근성)" }
+            - { value: 정보보호 및 사이버보안, label: "정보보호 및 사이버보안 (인프라·시스템 방어)" }
       - name: date
         label: 날짜와 시각
         type: date

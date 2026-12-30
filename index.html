@@ -3,7 +3,7 @@ layout: default
 nav: archive
 ---
 <div class="tools">
-  {% include filters.html items=site.posts %}
+  {% include filters.html %}
   <input id="search" type="search" placeholder="검색어 입력..." aria-label="글 검색">
 </div>
 <ul class="posts" id="list">
@@ -17,4 +17,4 @@ nav: archive
   </li>
 {% endfor %}
 </ul>
-<p class="empty" id="empty" role="status" hidden>검색 조건에 맞는 글이 없습니다.</p>
+<p class="empty" id="empty" role="status" hidden>조건에 맞는 글이 없습니다.</p>

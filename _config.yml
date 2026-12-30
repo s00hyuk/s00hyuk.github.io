@@ -10,11 +10,18 @@ wikidocs: ""
 # SenseDocent 앱 주소 (Hugging Face Space)
 docent_app: "https://s00hyuk-sense-docent.hf.space"
 
-# 주제 필터에 나오는 순서입니다. 해당 주제의 글이 있을 때만 버튼이 보입니다.
+# 주제입니다. 바꿀 때는 .pages.yml 두 곳과 기존 글의 topic도 함께 고칩니다.
 topics:
-  - 공공데이터
-  - 프라이버시·PETs
-  - 자율형 AI
+  - name: 데이터 구축 및 개방
+    about: 데이터 공급 및 활용
+  - name: 데이터 거버넌스
+    about: 데이터 관리 체계
+  - name: AI 안전 및 신뢰
+    about: AI 기술적·제도적 안정성
+  - name: AI 윤리 및 포용
+    about: 사회적 가치 및 접근성
+  - name: 정보보호 및 사이버보안
+    about: 인프라·시스템 방어
 
 permalink: /archive/:title/
 collections:

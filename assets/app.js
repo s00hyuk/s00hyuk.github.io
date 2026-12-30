@@ -24,6 +24,7 @@
     };
     buttons.forEach(button => button.addEventListener("click", () => {
       topic = button.dataset.filter;
+      document.getElementById("about-topic").textContent = button.dataset.about || "";
       buttons.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
       update();
     }));

@@ -21,6 +21,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;backgroun
 nav{display:flex;gap:24px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:500}
 nav a{padding:6px 0 4px;border-bottom:2px solid transparent;color:var(--dim);text-decoration:none}
 nav a[aria-current]{color:var(--strong);border-color:var(--strong)}
+nav .app{margin-left:auto}
 main{flex:1;padding:40px 0}
 .lead{color:var(--mute);font-size:15px;margin-bottom:24px}
 .tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
@@ -28,6 +29,7 @@ main{flex:1;padding:40px 0}
 .filters button{padding:7px 12px;border-radius:6px;font-size:13px;font-weight:500;color:var(--mute)}
 .filters button:hover{background:var(--faint)}
 .filters button[aria-pressed=true]{background:var(--strong);color:var(--bg)}
+.about{font-size:14px;color:var(--mute);margin-top:8px}.about:empty{display:none}
 #search{width:224px;padding:7px 12px;font-size:14px;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
 #search::placeholder{color:var(--dim)}
 .posts{border-top:1px solid var(--line)}
