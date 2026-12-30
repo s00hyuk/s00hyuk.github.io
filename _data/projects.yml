@@ -2,7 +2,3 @@
   kind: 앱
   url: /docent/
   summary: 명화를 공간의 배치와 몸의 감각으로 풀어 들려주는, 시각장애인을 위한 미술 해설 앱입니다. 작품 15편의 해설을 듣거나 직접 고른 그림으로 새 해설을 만들 수 있습니다.
-- title: 2026년 AI 재정사업 대시보드
-  kind: 데이터 시각화
-  url: https://s00hyuk.github.io/2026_AI_Budget_Projects/
-  summary: 533개 AI 재정사업의 2026년 예산을 소관부처, 분야, 지원형태별로 살펴보는 대시보드입니다.
