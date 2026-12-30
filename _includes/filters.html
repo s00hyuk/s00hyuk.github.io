@@ -1,0 +1,6 @@
+<div class="filters" role="group" aria-label="주제 필터">
+  <button type="button" data-filter="" aria-pressed="true">전체</button>
+  {% for topic in site.topics %}{% assign found = include.items | where: "topic", topic %}{% if found.size > 0 %}
+  <button type="button" data-filter="{{ topic | escape }}" aria-pressed="false">{{ topic }}</button>
+  {% endif %}{% endfor %}
+</div>

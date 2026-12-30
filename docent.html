@@ -1,0 +1,119 @@
+---
+title: SenseDocent
+permalink: /docent/
+---
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SenseDocent</title>
+<meta name="description" content="명화 15점을 공간과 감각으로 풀어 들려주는, 시각장애인을 위한 공감각 미술 해설입니다.">
+<meta property="og:title" content="SenseDocent">
+<meta property="og:description" content="명화 15점을 공간과 감각으로 풀어 들려주는, 시각장애인을 위한 공감각 미술 해설입니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/docent/images/monet-72.jpg' | absolute_url }}">
+<meta name="theme-color" content="#2c2759">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="manifest" href="{{ '/assets/docent/manifest.webmanifest' | relative_url }}">
+<link rel="icon" href="{{ '/assets/docent/icon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/docent/icon-180.png' | relative_url }}">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{ '/assets/docent/app.css' | relative_url }}">
+</head>
+<body data-app="{{ site.docent_app }}" data-images="{{ '/assets/docent/images/' | relative_url }}">
+
+<div id="gallery">
+  <header class="hero">
+    <div class="intro">
+      <a class="lab" href="{{ '/' | relative_url }}">← AI Data Governance Lab</a>
+      <h1 tabindex="-1" id="home-title">SenseDocent</h1>
+      <p>그림 속 배치를 먼저 떠올리고, 이어서 몸의 감각으로 느껴 봅니다. 시각장애인을 위해 만든 명화 해설 15편입니다.</p>
+      <a class="cta" href="#/monet-72">‘세느강의 보트’부터 듣기</a>
+    </div>
+    <img src="{{ '/assets/docent/images/monet-72.jpg' | relative_url }}" alt="" width="1200" height="930">
+  </header>
+  <main id="rooms"><noscript><p class="pad">작품을 보려면 JavaScript를 켜 주세요.</p></noscript></main>
+  <section class="own">
+    <h2>내 그림으로 해보기</h2>
+    <p>좋아하는 그림을 올리면 AI가 같은 방식으로 해설을 쓰고, 바로 들려드립니다.</p>
+    <a class="cta" href="#/new" id="open-new">그림 올리기</a>
+    <a class="recent" href="#/mine" id="recent" hidden></a>
+    <p class="fine">이곳의 해설은 AI가 쓴 초안입니다. 실제 그림과 다른 내용이 있을 수 있습니다.</p>
+  </section>
+</div>
+
+<main id="new" hidden>
+  <div class="bar"><a href="#/">← 작품 목록</a></div>
+  <form id="upload">
+    <h1 id="new-title" tabindex="-1">내 그림으로 해보기</h1>
+    <div class="drop">
+      <img id="preview" alt="고른 그림 미리보기" hidden>
+      <input type="file" id="file" accept="image/*" required aria-describedby="privacy">
+      <label for="file" id="file-label">그림 고르기 또는 사진 찍기</label>
+    </div>
+    <div class="fields">
+      <label for="artist">작가</label>
+      <select id="artist"><option value="">직접 입력</option></select>
+      <div id="custom">
+        <label for="artist-name">작가 이름 (몰라도 됩니다)</label>
+        <input type="text" id="artist-name" maxlength="60" autocomplete="off" placeholder="예: 김환기">
+        <label for="sense">어떤 감각으로 들을까요?</label>
+        <select id="sense"></select>
+      </div>
+      <button class="cta" id="make">해설 만들기</button>
+      <p id="status" role="status"></p>
+      <p id="problem" role="alert"></p>
+      <p class="fine" id="privacy">그림은 해설을 만들기 위해 Hugging Face와 OpenAI로 전송되며, 한동안 서버에 남을 수 있습니다. 얼굴이나 개인정보가 담긴 사진은 올리지 마세요. 모든 방문자를 합쳐 하루 10건까지 만들 수 있습니다.</p>
+    </div>
+  </form>
+</main>
+
+<main id="viewer" hidden>
+  <div class="bar">
+    <a href="#/" id="back">← 작품 목록</a>
+    <button type="button" id="open-settings">듣기 설정</button>
+  </div>
+  <div class="art"><img id="art" alt=""></div>
+  <div class="info">
+    <h1 id="title" tabindex="-1"></h1>
+    <p id="facts"></p>
+    <p id="feel"></p>
+    <p class="fine" id="caution"></p>
+    <p id="message" role="alert"></p>
+    <div id="script"></div>
+    <a class="again" id="again" href="#/new" hidden>다른 그림으로 해보기</a>
+    <nav class="others" id="others" aria-label="다른 작품"><a id="prev"></a><a id="next"></a></nav>
+  </div>
+  <div class="player" role="group" aria-label="해설 재생">
+    <progress id="progress" value="0" max="1" aria-label="해설 진행"></progress>
+    <button type="button" id="rewind">이전 문장</button>
+    <button type="button" id="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M7 4v16l13-8z"/></svg><span id="play-text">해설 듣기</span></button>
+    <button type="button" id="forward">다음 문장</button>
+  </div>
+</main>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog">
+    <h2 id="settings-title">듣기 설정</h2>
+    <fieldset><legend>말하기 속도</legend>
+      <label><input type="radio" name="rate" value="0.75">느리게</label>
+      <label><input type="radio" name="rate" value="1">보통</label>
+      <label><input type="radio" name="rate" value="1.35">빠르게</label>
+      <label><input type="radio" name="rate" value="1.8">아주 빠르게</label>
+    </fieldset>
+    <fieldset><legend>글자 크기</legend>
+      <label><input type="radio" name="size" value="1">보통</label>
+      <label><input type="radio" name="size" value="1.3">크게</label>
+      <label><input type="radio" name="size" value="1.7">아주 크게</label>
+    </fieldset>
+    <button class="cta">닫기</button>
+  </form>
+</dialog>
+
+<script src="{{ '/assets/docent/data.js' | relative_url }}"></script>
+<script src="{{ '/assets/docent/upload.js' | relative_url }}"></script>
+<script src="{{ '/assets/docent/app.js' | relative_url }}"></script>
+</body>
+</html>

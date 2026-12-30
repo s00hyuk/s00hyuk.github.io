@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article>
+  <a class="back" href="{{ '/' | relative_url }}">← 목록으로</a>
+  <header class="head">
+    <div class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time><span>{{ page.topic }}</span></div>
+    <h1>{{ page.title }}</h1>
+  </header>
+  {% if page.tldr %}<div class="tldr"><strong>TL;DR · 핵심 요약</strong><p>{{ page.tldr }}</p></div>{% endif %}
+  <div class="prose">
+{{ content }}
+  </div>
+  {% if page.insight or page.checklist %}<div class="end">
+    {% if page.insight %}<blockquote><strong>한 줄 제언 (Insight)</strong><p>{{ page.insight }}</p></blockquote>{% endif %}
+    {% if page.checklist %}<div class="checklist"><h2>실무자 체크리스트</h2><ul>{% for item in page.checklist %}<li>{{ item }}</li>{% endfor %}</ul></div>{% endif %}
+  </div>{% endif %}
+  <a class="back last" href="{{ '/' | relative_url }}">← 목록으로</a>
+</article>

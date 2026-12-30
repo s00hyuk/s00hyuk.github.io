@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% assign summary = page.tldr | default: page.description | default: site.description %}{% assign heading = page.title %}{% if page.nav == "memos" and page.layout == "memo" %}{% assign summary = page.content | markdownify | strip_html | normalize_whitespace %}{% assign heading = summary | truncate: 50 %}{% endif %}
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ heading | escape }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ summary | truncate: 160 | escape }}">
+<meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ heading | escape }}{% endif %}">
+<meta property="og:description" content="{{ summary | truncate: 160 | escape }}">
+<meta property="og:type" content="{% if page.layout == 'post' or page.layout == 'memo' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+<script>try{var t=localStorage.getItem("theme")}catch(e){}if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div>
+      <p class="site"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="tagline">{{ site.description }}</p>
+      <div class="links">{% include links.html %}</div>
+    </div>
+    <button id="theme" type="button" aria-label="밝은 화면과 어두운 화면 전환">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+    </button>
+  </header>
+  <nav aria-label="주요 메뉴">
+    <a href="{{ '/' | relative_url }}"{% if page.nav == "archive" %} aria-current="true"{% endif %}>Archive</a>
+    <a href="{{ '/memos/' | relative_url }}"{% if page.nav == "memos" %} aria-current="true"{% endif %}>출근길 메모</a>
+    <a href="{{ '/docent/' | relative_url }}"{% if page.nav == "docent" %} aria-current="true"{% endif %}>SenseDocent</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.nav == "about" %} aria-current="true"{% endif %}>About</a>
+  </nav>
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <span>© 2026 {{ site.title }}</span>
+    <span class="links">{% include links.html %}<a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
+  </footer>
+</div>
+<script src="{{ '/assets/app.js' | relative_url }}"></script>
+</body>
+</html>

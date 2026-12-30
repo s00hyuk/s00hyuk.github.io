@@ -1,0 +1,15 @@
+{
+  "name": "SenseDocent",
+  "short_name": "SenseDocent",
+  "description": "그림을 소리와 몸의 감각으로 듣는 미술 해설",
+  "lang": "ko",
+  "start_url": "../../docent/",
+  "scope": "../../docent/",
+  "display": "standalone",
+  "background_color": "#2c2759",
+  "theme_color": "#2c2759",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

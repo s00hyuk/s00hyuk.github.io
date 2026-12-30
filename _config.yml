@@ -1,0 +1,36 @@
+title: AI Data Governance Lab
+description: 오늘의 인사이트가 내일의 경쟁력이 되는, AI 데이터 거버넌스 아카이브
+lang: ko
+timezone: Asia/Seoul
+
+# 본인 페이지 주소를 넣으면 사이트에 링크가 나타납니다. 비어 있으면 숨겨집니다.
+linkedin: ""
+wikidocs: ""
+
+# SenseDocent 앱 주소 (Hugging Face Space)
+docent_app: "https://s00hyuk-sense-docent.hf.space"
+
+# 주제 필터에 나오는 순서입니다. 해당 주제의 글이 있을 때만 버튼이 보입니다.
+topics:
+  - 공공데이터
+  - 프라이버시·PETs
+  - 자율형 AI
+
+permalink: /archive/:title/
+collections:
+  memos:
+    output: true
+    permalink: /memos/:name/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, nav: archive }
+  - scope: { path: "", type: memos }
+    values: { layout: memo, nav: memos }
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - README.md

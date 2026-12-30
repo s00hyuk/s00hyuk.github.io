@@ -1,0 +1,18 @@
+---
+layout: default
+nav: memos
+title: 출근길 메모
+description: 출근길에 떠오른 AI와 데이터 거버넌스 생각을 짧게 남깁니다.
+permalink: /memos/
+---
+<h1 class="sr">출근길 메모</h1>
+<p class="lead">{{ page.description }}</p>
+{% assign memos = site.memos | sort: "date" | reverse %}
+<div class="tools">{% include filters.html items=memos %}</div>
+<ul class="memos" id="list">
+{% for m in memos %}
+  <li class="memo" data-topic="{{ m.topic | escape }}">
+{% include memo.html memo=m body=m.content %}
+  </li>
+{% endfor %}
+</ul>
