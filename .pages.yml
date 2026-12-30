@@ -184,6 +184,7 @@ content:
         fields:
           - { name: period, label: 기간 또는 연도, type: string }
           - { name: text, label: 내용, type: string, required: true }
+          - { name: detail, label: 세부 내용 (선택), type: string, list: true }
       - name: research
         label: 연구·논문
         type: object
@@ -191,6 +192,7 @@ content:
         fields:
           - { name: period, label: 기간 또는 연도, type: string }
           - { name: text, label: 내용, type: string, required: true }
+          - { name: detail, label: 세부 내용 (선택), type: string, list: true }
       - name: certificates
         label: 자격·인증
         type: object
@@ -198,6 +200,7 @@ content:
         fields:
           - { name: period, label: 기간 또는 연도, type: string }
           - { name: text, label: 내용, type: string, required: true }
+          - { name: detail, label: 세부 내용 (선택), type: string, list: true }
       - name: awards
         label: 수상·대외활동
         type: object
@@ -205,3 +208,4 @@ content:
         fields:
           - { name: period, label: 기간 또는 연도, type: string }
           - { name: text, label: 내용, type: string, required: true }
+          - { name: detail, label: 세부 내용 (선택), type: string, list: true }

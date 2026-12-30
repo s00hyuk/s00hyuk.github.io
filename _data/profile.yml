@@ -1,7 +1,46 @@
 # About의 이력입니다. 비어 있는 항목은 사이트에 나타나지 않습니다.
 name: 임수혁
 title: 공학박사(Ph.D.)
-career: []
-research: []
-certificates: []
-awards: []
+career:
+  - period: 2025.11 - 현재
+    text: 국가인공지능전략위원회 정책기획국 AI데이터규제혁신팀 전문관 (파견)
+    detail:
+      - 대한민국 AI 행동계획과 국가 AI·데이터 거버넌스 수립 지원
+      - AI 학습용 저작권, 데이터 가치평가, 개인정보 분야 규제 개선
+      - 국가 AI 보안과 사이버복원력 강화 정책 지원
+  - period: 2016.06 - 현재
+    text: 한국지능정보사회진흥원(NIA) 공공지능데이터본부 지능데이터기반행정팀 책임연구원
+    detail:
+      - NIA 인공지능 전환 추진전략 수립 참여
+      - AI·데이터 기반 행정과 범정부 데이터분석시스템 운영·고도화
+      - 공공데이터 개방·활용 활성화, 메타데이터 표준화와 품질관리
+      - 공공부문 데이터 분석 사업과 데이터 기반 행정 컨설팅
+research:
+  - period: ""
+    text: 한국IT서비스학회, 한국정보기술학회 등 KCI 학술지에 논문 다수 게재
+certificates:
+  - period: ""
+    text: 빅데이터분석기사
+  - period: ""
+    text: 데이터거래사
+  - period: ""
+    text: 행정안전부 AI 데이터 전문인재 (AI챔피언 블랙)
+  - period: ""
+    text: 데이터아키텍처 준전문가(DAsP), 데이터분석 준전문가(ADsP)
+  - period: ""
+    text: AICE Associate, Basic
+awards:
+  - period: "2024"
+    text: NIA 데이터 분석활용 경진대회 원장상
+  - period: "2023"
+    text: NIA 데이터 분석활용 경진대회 원장상
+  - period: "2023"
+    text: NIA 아차사고 사례 및 유해위험요인 발굴 공모전 최우수상
+  - period: "2022"
+    text: 데이터 기반 행정 활성화 유공 표창 (행정안전부 장관)
+  - period: "2022"
+    text: NIA 경영평가 실적 우수직원 기관장 표창
+  - period: "2020"
+    text: NIA 창립기념일 우수직원 기관장 표창
+  - period: 대외활동
+    text: 조달청, 한국인터넷진흥원(KISA), 한국데이터산업진흥원(K-DATA), 서울AI재단 등 평가·자문위원
