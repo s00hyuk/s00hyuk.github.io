@@ -67,6 +67,7 @@ h1{font-size:24px;line-height:1.4;letter-spacing:-.025em;color:var(--strong)}.he
 .checklist h2{font-size:14px;color:var(--strong);margin-bottom:12px}
 .checklist li{position:relative;padding-left:24px;font-size:14px;color:var(--mute)}.checklist li+li{margin-top:8px}.checklist li::before{content:"□";position:absolute;left:0;color:var(--dim)}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+footer p{flex-basis:100%}
 @media(max-width:640px){
   .page{padding:40px 20px}.site,h1{font-size:20px}main{padding:32px 0}
   .posts a{grid-template-columns:auto minmax(0,1fr)}.title{grid-column:1/-1;grid-row:2}.posts .tags{grid-column:1/-1;max-width:none;justify-content:flex-start}.cv>ul>li{grid-template-columns:1fr}
