@@ -1,3 +1,8 @@
+- title: AI 재정사업 계보 대시보드
+  kind: 데이터 시각화
+  year: "2026"
+  url: /ai-budget/
+  summary: 2018~2027년 AI 재정사업을 연도별로 이어, 예산이 어디서 늘고 줄었는지 살펴보는 대시보드입니다. 사업별 금액 변화와 이름·소관 변경, 연결 근거를 함께 볼 수 있습니다.
 - title: 센스도슨트 (SenseDocent)
   kind: 앱
   url: /docent/
