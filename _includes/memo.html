@@ -3,9 +3,9 @@
   <span>{{ include.memo.topic }}</span>
 </div>
 <div class="prose">{{ include.body }}</div>
-{% if include.memo.source_url or include.memo.related %}
+{% assign source = include.memo.source_url | default: "" %}{% assign related = include.memo.related | default: "" %}{% if source != "" or related != "" %}
 <div class="refs">
-  {% if include.memo.source_url %}<a href="{{ include.memo.source_url }}" target="_blank" rel="noopener noreferrer">출처: {{ include.memo.source_name | default: "원문" }}</a>{% endif %}
-  {% if include.memo.related %}{% for p in site.posts %}{% if p.path contains include.memo.related %}<a href="{{ p.url | relative_url }}">이어진 글: {{ p.title }}</a>{% endif %}{% endfor %}{% endif %}
+  {% if source != "" %}<a href="{{ include.memo.source_url }}" target="_blank" rel="noopener noreferrer">출처: {{ include.memo.source_name | default: "원문" }}</a>{% endif %}
+  {% if related != "" %}{% for p in site.posts %}{% if p.path contains related %}<a href="{{ p.url | relative_url }}">이어진 글: {{ p.title }}</a>{% endif %}{% endfor %}{% endif %}
 </div>
 {% endif %}

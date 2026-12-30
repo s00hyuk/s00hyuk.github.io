@@ -2,6 +2,12 @@
 
 글 하나가 파일 하나입니다. GitHub에 파일을 올리면 GitHub Pages가 페이지로 만들어 줍니다.
 
+## 글쓰기 화면
+
+<https://app.pagescms.org>에서 GitHub로 로그인하고 이 저장소를 열면 양식에 맞춰 글을 쓸 수 있습니다. 설정은 `.pages.yml`에 있습니다. 새 주제는 `.pages.yml` 두 곳과 `_config.yml`의 `topics`에 함께 추가합니다.
+
+아래는 파일로 직접 쓰는 방법입니다.
+
 ## 짧은 글 (출근길 메모)
 
 GitHub 저장소에서 Add file > Create new file을 누르고, 파일 이름을 `_memos/2026-12-30-short-name.md`처럼 적습니다. 이름의 뒷부분은 주소가 되므로 영문 소문자와 하이픈을 권합니다.

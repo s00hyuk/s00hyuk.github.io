@@ -1,5 +1,5 @@
 ---
-date: 2026-12-19 08:30:00 +0900
+date: 2026-12-19T08:30:00+09:00
 topic: 프라이버시·PETs
 related: synthetic-data-pets
 ---

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-18 08:40:00 +0900
+date: 2026-12-18T08:40:00+09:00
 topic: 자율형 AI
 related: autonomous-ai-agent-governance
 ---
