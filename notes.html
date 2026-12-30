@@ -1,11 +1,12 @@
 ---
 layout: default
-nav: memos
-title: 출근길 메모
-description: 출근길에 떠오른 AI와 데이터 거버넌스 생각을 짧게 남깁니다.
-permalink: /memos/
+nav: notes
+title: Notes
+description: 트렌드, 기사 코멘트, 실무 단상을 짧게 남깁니다.
+permalink: /notes/
+redirect_from: /memos/
 ---
-<h1 class="sr">출근길 메모</h1>
+<h1 class="sr">Notes</h1>
 <p class="lead">{{ page.description }}</p>
 {% assign memos = site.memos | sort: "date" | reverse %}
 <div class="tools">{% include filters.html %}</div>
@@ -16,4 +17,4 @@ permalink: /memos/
   </li>
 {% endfor %}
 </ul>
-<p class="empty" id="empty" role="status" hidden>아직 이 주제의 메모가 없습니다.</p>
+<p class="empty" id="empty" role="status" hidden>아직 이 주제의 노트가 없습니다.</p>

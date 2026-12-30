@@ -5,7 +5,7 @@ timezone: Asia/Seoul
 
 # 본인 페이지 주소를 넣으면 사이트에 링크가 나타납니다. 비어 있으면 숨겨집니다.
 linkedin: ""
-wikidocs: ""
+wikidocs: "https://wikidocs.net/blog/@AI-DATA-GOVERNANCE/"
 
 # SenseDocent 앱 주소 (Hugging Face Space)
 docent_app: "https://s00hyuk-sense-docent.hf.space"
@@ -27,17 +27,18 @@ permalink: /archive/:title/
 collections:
   memos:
     output: true
-    permalink: /memos/:name/
+    permalink: /notes/:name/
 
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post, nav: archive }
+    values: { layout: post, nav: insights }
   - scope: { path: "", type: memos }
-    values: { layout: memo, nav: memos }
+    values: { layout: memo, nav: notes }
 
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 exclude:
   - README.md

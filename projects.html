@@ -1,0 +1,18 @@
+---
+layout: default
+nav: projects
+title: Projects
+description: 직접 구현하고 실험한 앱과 연구 자료를 모아 둡니다.
+permalink: /projects/
+---
+<h1 class="sr">Projects</h1>
+<p class="lead">{{ page.description }}</p>
+<ul class="projects">
+{% for p in site.data.projects %}
+  <li>
+    <div class="meta"><span>{{ p.kind }}</span>{% if p.year %}<span>{{ p.year }}</span>{% endif %}</div>
+    <h2>{% if p.url and p.url != "" %}{% assign start = p.url | slice: 0, 1 %}<a href="{% if start == '/' %}{{ p.url | relative_url }}{% else %}{{ p.url }}{% endif %}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h2>
+    <p>{{ p.summary }}</p>
+  </li>
+{% endfor %}
+</ul>

@@ -1,5 +1,6 @@
 ---
 date: 2026-12-19T08:30:00+09:00
+redirect_from: /memos/2026-12-19-safe-is-not-fair/
 topic: 데이터 거버넌스
 related: synthetic-data-pets
 ---

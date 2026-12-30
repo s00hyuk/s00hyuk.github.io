@@ -1,5 +1,6 @@
 ---
 date: 2026-12-18T08:40:00+09:00
+redirect_from: /memos/2026-12-18-who-is-responsible/
 topic: AI 안전 및 신뢰
 related: autonomous-ai-agent-governance
 ---

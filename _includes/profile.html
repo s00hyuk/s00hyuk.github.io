@@ -1,0 +1,4 @@
+{% if include.items.size > 0 %}<section class="cv">
+  <h2>{{ include.title }}</h2>
+  <ul>{% for item in include.items %}<li><span>{{ item.period }}</span><p>{{ item.text }}</p></li>{% endfor %}</ul>
+</section>{% endif %}

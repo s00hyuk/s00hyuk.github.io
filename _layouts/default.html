@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% assign summary = page.tldr | default: page.description | default: site.description %}{% assign heading = page.title %}{% if page.nav == "memos" and page.layout == "memo" %}{% assign summary = page.content | markdownify | strip_html | normalize_whitespace %}{% assign heading = summary | truncate: 50 %}{% endif %}
+{% assign summary = page.tldr | default: page.description | default: site.description %}{% assign heading = page.title %}{% if page.layout == "memo" %}{% assign summary = page.content | markdownify | strip_html | normalize_whitespace %}{% assign heading = summary | truncate: 50 %}{% endif %}
 <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ heading | escape }} | {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ summary | truncate: 160 | escape }}">
 <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ heading | escape }}{% endif %}">
@@ -31,17 +31,17 @@
     </button>
   </header>
   <nav aria-label="주요 메뉴">
-    <a href="{{ '/' | relative_url }}"{% if page.nav == "archive" %} aria-current="true"{% endif %}>아카이브</a>
-    <a href="{{ '/memos/' | relative_url }}"{% if page.nav == "memos" %} aria-current="true"{% endif %}>출근길 메모</a>
-    <a href="{{ '/about/' | relative_url }}"{% if page.nav == "about" %} aria-current="true"{% endif %}>소개</a>
-    <a href="{{ '/docent/' | relative_url }}" class="app">센스도슨트 앱</a>
+    <a href="{{ '/' | relative_url }}"{% if page.nav == "insights" %} aria-current="true"{% endif %}>Insights</a>
+    <a href="{{ '/notes/' | relative_url }}"{% if page.nav == "notes" %} aria-current="true"{% endif %}>Notes</a>
+    <a href="{{ '/projects/' | relative_url }}"{% if page.nav == "projects" %} aria-current="true"{% endif %}>Projects</a>
+    <a href="{{ '/about/' | relative_url }}"{% if page.nav == "about" %} aria-current="true"{% endif %}>About</a>
   </nav>
   <main>
 {{ content }}
   </main>
   <footer>
     <span>© 2026 {{ site.title }}</span>
-    <span class="links">{% include links.html %}<a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
+    <span class="links"><a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
   </footer>
 </div>
 <script src="{{ '/assets/app.js' | relative_url }}"></script>

@@ -1,11 +1,12 @@
 ---
 layout: default
 ---
-<article>
+<article class="reading">
   <a class="back" href="{{ '/' | relative_url }}">← 목록으로</a>
   <header class="head">
     <div class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time><span>{{ page.topic }}</span></div>
     <h1>{{ page.title }}</h1>
+    {% if page.tags.size > 0 %}<p class="tags">{% for tag in page.tags %}<span>#{{ tag }}</span>{% endfor %}</p>{% endif %}
   </header>
   {% assign tldr = page.tldr | default: "" %}{% assign insight = page.insight | default: "" %}{% assign checks = page.checklist | default: "" %}{% if tldr != "" %}<div class="tldr"><strong>TL;DR · 핵심 요약</strong><p>{{ page.tldr }}</p></div>{% endif %}
   <div class="prose">

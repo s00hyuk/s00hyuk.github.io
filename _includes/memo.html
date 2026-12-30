@@ -1,5 +1,5 @@
 <div class="meta">
-  <a href="{{ include.memo.url | relative_url }}" title="이 메모의 주소"><time datetime="{{ include.memo.date | date: '%Y-%m-%d' }}">{{ include.memo.date | date: "%Y-%m-%d" }}</time></a>
+  <a href="{{ include.memo.url | relative_url }}" title="이 노트의 주소"><time datetime="{{ include.memo.date | date: '%Y-%m-%d' }}">{{ include.memo.date | date: "%Y-%m-%d" }}</time></a>
   <span>{{ include.memo.topic }}</span>
 </div>
 <div class="prose">{{ include.body }}</div>

@@ -12,12 +12,12 @@ settings:
 
 content:
   - name: memos
-    label: 출근길 메모
+    label: Notes (짧은 글)
     type: collection
     path: _memos
     filename: "memo-{year}{month}{day}-{hour}{minute}{second}.md"
     create:
-      label: 새 메모
+      label: 새 노트
     view:
       primary: date
       fields: [date, topic]
@@ -71,7 +71,7 @@ content:
           search: fields.title
 
   - name: posts
-    label: 아카이브 (긴 글)
+    label: Insights (긴 글)
     type: collection
     path: _posts
     filename: "{year}-{month}-{day}-{fields.slug}.md"
@@ -118,6 +118,11 @@ content:
           time: true
           timezone: Asia/Seoul
           format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: tags
+        label: 핵심 키워드 (선택)
+        type: string
+        list: true
+        description: 목록에 함께 나옵니다. 두세 개가 적당합니다.
       - name: tldr
         label: 핵심 요약 (선택)
         type: text
@@ -132,3 +137,71 @@ content:
         label: 실무자 체크리스트 (선택)
         type: string
         list: true
+
+  - name: projects
+    label: Projects
+    type: file
+    path: _data/projects.yml
+    list: true
+    fields:
+      - name: title
+        label: 이름
+        type: string
+        required: true
+      - name: kind
+        label: 종류
+        type: string
+        required: true
+        description: 앱, 논문, 발표 자료처럼 짧게 씁니다.
+      - name: year
+        label: 연도 (선택)
+        type: string
+      - name: url
+        label: 주소 (선택)
+        type: string
+      - name: summary
+        label: 설명
+        type: text
+        required: true
+
+  - name: profile
+    label: About 이력
+    type: file
+    path: _data/profile.yml
+    fields:
+      - name: name
+        label: 이름
+        type: string
+        required: true
+      - name: title
+        label: 타이틀
+        type: string
+        required: true
+      - name: career
+        label: 주요 경력
+        type: object
+        list: true
+        fields:
+          - { name: period, label: 기간 또는 연도, type: string }
+          - { name: text, label: 내용, type: string, required: true }
+      - name: research
+        label: 연구·논문
+        type: object
+        list: true
+        fields:
+          - { name: period, label: 기간 또는 연도, type: string }
+          - { name: text, label: 내용, type: string, required: true }
+      - name: certificates
+        label: 자격·인증
+        type: object
+        list: true
+        fields:
+          - { name: period, label: 기간 또는 연도, type: string }
+          - { name: text, label: 내용, type: string, required: true }
+      - name: awards
+        label: 수상·대외활동
+        type: object
+        list: true
+        fields:
+          - { name: period, label: 기간 또는 연도, type: string }
+          - { name: text, label: 내용, type: string, required: true }

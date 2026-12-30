@@ -1,15 +1,22 @@
 ---
 layout: default
 nav: about
-title: 소개
+title: About
 permalink: /about/
 ---
-<h1 class="sr">소개</h1>
+{% assign me = site.data.profile %}
+<h1 class="sr">About</h1>
 <div class="prose">
-<p><strong>AI Data Governance Lab</strong>은 매일의 출근길에 마주하는 AI와 데이터 거버넌스 현안을 짚고, 현업과 정책의 시각에서 대안을 정리해 두는 개인 연구 아카이브입니다.</p>
+<p><strong>AI Data Governance Lab</strong>은 매일의 현안 속에서 마주하는 AI와 데이터 거버넌스 이슈를 짚고, 현업과 정책의 시각에서 대안을 정리해 두는 개인 연구 아카이브입니다.</p>
 <p>단순한 뉴스 요약보다는 기술 도입 과정에서 발생하는 딜레마와 실무자가 점검해야 할 기준을 중심으로 기록합니다.</p>
-<p>다루는 주제는 다섯 가지입니다.</p>
-<ul>
+<h2>다루는 주제</h2>
+<ol>
 {% for topic in site.topics %}<li><strong>{{ topic.name }}</strong>: {{ topic.about }}</li>
-{% endfor %}</ul>
+{% endfor %}</ol>
+<h2>{{ me.name }}</h2>
+<p>{{ me.title }}</p>
 </div>
+{% include profile.html title="주요 경력" items=me.career %}
+{% include profile.html title="연구·논문" items=me.research %}
+{% include profile.html title="자격·인증" items=me.certificates %}
+{% include profile.html title="수상·대외활동" items=me.awards %}

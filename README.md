@@ -8,7 +8,7 @@
 
 아래는 파일로 직접 쓰는 방법입니다.
 
-## 짧은 글 (출근길 메모)
+## Notes (짧은 글)
 
 GitHub 저장소에서 Add file > Create new file을 누르고, 파일 이름을 `_memos/2026-12-30-short-name.md`처럼 적습니다. 이름의 뒷부분은 주소가 되므로 영문 소문자와 하이픈을 권합니다.
 
@@ -32,7 +32,7 @@ related: synthetic-data-pets
 
 `date`가 미래 시각이면 글이 나타나지 않습니다.
 
-## 아카이브 (긴 글)
+## Insights (긴 글)
 
 `_posts/2026-12-30-short-name.md`로 만듭니다. `tldr`, `insight`, `checklist`는 없어도 됩니다.
 
@@ -40,6 +40,7 @@ related: synthetic-data-pets
 ---
 title: "제목"
 topic: AI 안전 및 신뢰
+tags: [키워드, 키워드]
 tldr: "핵심 요약"
 insight: "한 줄 제언"
 checklist:
@@ -54,6 +55,8 @@ checklist:
 ## 설정
 
 - `_config.yml`: LinkedIn과 WikiDocs 주소, 주제 목록. 새 주제를 쓰려면 `topics`에도 추가합니다.
+- `_data/projects.yml`: Projects 목록
+- `_data/profile.yml`: About의 이력. 비어 있는 항목은 나타나지 않습니다.
 - `about.html`: 소개 글
 - `docent.html`, `assets/docent/`: SenseDocent. 작품 제목과 해설은 `assets/docent/data.js`에서 고칩니다.
 
